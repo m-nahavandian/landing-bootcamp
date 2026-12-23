@@ -1,0 +1,14 @@
+@font-face{
+  font-family: "vazirmatn";
+  src: url('../font/Vazirmatn.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+
+@font-face {
+	font-family: 'YekanBakh';
+	src: url('../font/YekanBakh.woff2') format('woff2');
+	font-weight: 100 900;
+	font-style: normal;
+}
